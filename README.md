@@ -1,7 +1,7 @@
 ## 🧪 Status
 ✔ API tested locally  
 ✔ Endpoints working  
-✔ Ready for review
+✔ Ready for review  
 
 # 🚀 Bynry Backend Case Study - Mayank Korde
 
@@ -17,19 +17,19 @@ This repository contains my solution to the Backend Engineering Intern case stud
 The case study is based on building core backend components for **StockFlow**, a B2B SaaS inventory management platform used by businesses to manage products, warehouses, inventory, and supplier relationships.
 
 This submission focuses on demonstrating:
-- Strong backend engineering fundamentals
-- Clean and scalable system design
-- Real-world problem-solving approach
+- Strong backend engineering fundamentals  
+- Clean and scalable system design  
+- Real-world problem-solving approach  
 
 ---
 
 ## ⚙️ Tech Stack
 
-- **Python**
-- **Flask**
-- **SQLAlchemy (ORM)**
-- **PostgreSQL (assumed)**
-- **REST API Design**
+- Python  
+- Flask  
+- SQLAlchemy (ORM)  
+- PostgreSQL (assumed)  
+- REST API Design  
 
 ---
 
@@ -56,42 +56,43 @@ bynry-backend-case-study/
 ## 🧪 Case Study Breakdown
 
 ### 🔹 Part 1: Code Review & Debugging
-- Identified critical issues in the given API implementation
-- Added input validation and error handling
-- Implemented transaction management for consistency
-- Fixed data modeling issues for scalability
+- Identified critical issues in the given API implementation  
+- Added input validation and error handling  
+- Implemented transaction management for consistency  
+- Fixed data modeling issues for scalability  
 
-👉 **Focus:** Reliability, correctness, and production-readiness
+👉 **Focus:** Reliability, correctness, and production-readiness  
 
 ---
 
 ### 🔹 Part 2: Database Design
 - Designed a normalized and scalable schema supporting:
-  - Multi-warehouse inventory
-  - Supplier-product relationships
-  - Inventory tracking (audit logs)
-  - Product bundles
-- Added constraints and indexing strategies
-- Identified missing product requirements
+  - Multi-warehouse inventory  
+  - Supplier-product relationships  
+  - Inventory tracking (audit logs)  
+  - Product bundles  
+- Added constraints and indexing strategies  
+- Identified missing product requirements  
 
-👉 **Focus:** Scalability, flexibility, and data integrity
+👉 **Focus:** Scalability, flexibility, and data integrity  
 
 ---
 
 ### 🔹 Part 3: Low Stock Alerts API
-Implemented:
+
+**Endpoint:**
 
 GET /api/companies/{company_id}/alerts/low-stock
 
 
-Features:
-- Multi-warehouse stock tracking
-- Low stock detection using dynamic thresholds
-- Recent sales-based filtering
-- Stockout prediction logic
-- Supplier information for reordering
+**Features:**
+- Multi-warehouse stock tracking  
+- Low stock detection using dynamic thresholds  
+- Recent sales-based filtering  
+- Stockout prediction logic  
+- Supplier information for reordering  
 
-👉 **Focus:** Business logic and real-world backend design
+👉 **Focus:** Business logic and real-world backend design  
 
 ---
 
@@ -102,7 +103,7 @@ Features:
 - ✅ Real-world edge case handling  
 - ✅ Scalable multi-warehouse architecture  
 - ✅ Performance-aware design (indexing & queries)  
-- ✅ Business-oriented thinking (alerts, suppliers, demand)
+- ✅ Business-oriented thinking (alerts, suppliers, demand)  
 
 ---
 
@@ -118,13 +119,13 @@ Features:
 
 ## 🚀 Future Improvements
 
-- Authentication & Authorization (JWT)
-- Caching using Redis
-- Background jobs (Celery) for alert processing
-- Pagination & filtering for APIs
-- Microservices architecture
-- Real-time alerts (WebSockets)
-- AI-based demand forecasting
+- Authentication & Authorization (JWT)  
+- Caching using Redis  
+- Background jobs (Celery) for alert processing  
+- Pagination & filtering for APIs  
+- Microservices architecture  
+- Real-time alerts (WebSockets)  
+- AI-based demand forecasting  
 
 ---
 
