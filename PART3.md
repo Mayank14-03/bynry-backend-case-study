@@ -113,3 +113,6 @@ def get_low_stock_alerts(company_id):
         "alerts": alerts,
         "total_alerts": len(alerts)
     }), 200
+
+## 🧪 Testing
+The API was tested locally using a Flask server and returned correct JSON responses.

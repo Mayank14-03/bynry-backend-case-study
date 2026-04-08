@@ -1,7 +1,7 @@
 # Basic schema representation for case study demonstration
 
 from sqlalchemy import Column, Integer, String, ForeignKey, Numeric, UniqueConstraint
-from sqlalchemy.ext.declarative import declarative_base
+from sqlalchemy.orm import declarative_base
 
 Base = declarative_base()
 
